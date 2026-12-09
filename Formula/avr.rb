@@ -3,9 +3,9 @@ class Avr < Formula
   homepage "https://avrea.com/"
   # `brew tap` loads the formula for every OS and architecture, so each needs
   # a URL. Intel Macs get this one but are refused by `depends_on arch`.
-  url "https://github.com/avrea-com/cli/releases/download/v0.14.0/avr_0.14.0_darwin_arm64.tar.gz"
-  version "0.14.0"
-  sha256 "75e2ff0fd03589d64f5b43a470b98afca68ae038e8da4d779c0181bdc30b6b7e"
+  url "https://github.com/avrea-com/cli/releases/download/v0.14.1/avr_0.14.1_darwin_arm64.tar.gz"
+  version "0.14.1"
+  sha256 "a5ff42ca21b953b9ab3681e5eadadf67c3a68672aec6b23147d74d6c0831e086"
   license "Apache-2.0"
 
   on_macos do
@@ -15,12 +15,12 @@ class Avr < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/avrea-com/cli/releases/download/v0.14.0/avr_0.14.0_linux_amd64.tar.gz"
-      sha256 "860c346c9ee3183894e380d8d8c9fc9b502d3ba6fb04b35c79b26d9aa0c65a3d"
+      url "https://github.com/avrea-com/cli/releases/download/v0.14.1/avr_0.14.1_linux_amd64.tar.gz"
+      sha256 "e062c3bec7722ae4c0997f2904e253748e59a38a301f2f93ab1f8808b72512c2"
     end
     on_arm do
-      url "https://github.com/avrea-com/cli/releases/download/v0.14.0/avr_0.14.0_linux_arm64.tar.gz"
-      sha256 "2eb442296f516b547bfa6031b5ed2763517f5aac1c818a4c08e7947effdef375"
+      url "https://github.com/avrea-com/cli/releases/download/v0.14.1/avr_0.14.1_linux_arm64.tar.gz"
+      sha256 "86c6be3753b31d116ca4b0dc407addd09d05cf0041d4a3f4c80d05270d5e700b"
     end
   end
 
